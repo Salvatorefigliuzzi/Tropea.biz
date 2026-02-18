@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>Errore</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 2rem;
+      background-color: #fff5f5;
+    }
+    .box {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: 3rem auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border: 1px solid #f44336;
+    }
+    h1 {
+      color: #f44336;
+    }
+    p {
+      font-size: 1.1rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Errore</h1>
+    <p>{{message}}</p>
+    {{#if details}}
+      <p><small>{{details}}</small></p>
+    {{/if}}
+    <div style="margin-top: 20px;">
+        <a href="{{loginUrl}}" style="display: inline-block; padding: 10px 20px; background-color: #f44336; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">Vai alla Login</a>
+    </div>
+  </div>
+</body>
+</html>

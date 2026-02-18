@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Confermato</title>
+  <style>
+    :root {
+      --color-primary: #FF5722;
+      --color-primary-dark: #E64A19;
+      --color-text: #262626;
+      --color-text-light: #8E8E8E;
+      --color-background: #FAFAFA;
+      --color-white: #FFFFFF;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--color-text);
+      background-color: var(--color-background);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+      color: var(--color-white);
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 16px 16px 0 0;
+    }
+
+    .content {
+      background-color: var(--color-white);
+      padding: 40px;
+      border-radius: 0 0 16px 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .welcome-text {
+      font-size: 18px;
+      margin: 20px 0;
+      color: var(--color-text-light);
+    }
+
+    .message {
+      font-size: 16px;
+      color: var(--color-text);
+      margin: 20px 0;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: var(--color-text-light);
+      font-size: 14px;
+    }
+
+    .logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="/asset/logo.jpg" alt="Logo" class="logo">
+      <h1>Account Confermato</h1>
+    </div>
+    
+    <div class="content">
+      <p class="welcome-text">
+        Ciao {{user.nome}} {{user.cognome}},
+      </p>
+      
+      <div class="message">
+        {{message}}
+      </div>
+
+      <div class="footer">
+        <p>Grazie per aver scelto Tropea.biz!</p>
+        <p>© 2026 Tropea.biz. Tutti i diritti riservati.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
